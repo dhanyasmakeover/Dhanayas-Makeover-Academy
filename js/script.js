@@ -8,7 +8,8 @@
 
   function waURL(t) { return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(t); }
   function imgTag(id, w, alt) {
-    return '<img src="' + U(id, w) + '" alt="' + alt + '" loading="lazy" onerror="this.onerror=null;this.src=\'' + FALL + '\'">';
+    var src = id.indexOf('/') !== -1 ? id : U(id, w);
+    return '<img src="' + src + '" alt="' + alt + '" loading="lazy" onerror="this.onerror=null;this.src=\'' + FALL + '\'">';
   }
 
   var IMG = {
@@ -21,10 +22,10 @@
   };
 
   var courses = [
-    ['Professional Makeup Artist', '3 Months', 'Foundations, skin prep, party glam, HD & airbrush bridal looks.', IMG.b],
-    ['Advanced Bridal Artistry', '6 Weeks', 'South Indian bridal, reception styling, waterproof base & client handling.', IMG.a],
-    ['Hair Styling & Saree Draping', '2 Months', 'Bridal hairdos, floral jadai braiding, saree draping & finishing.', IMG.d],
-    ['Skin Care & Beauty Therapy', '6 Weeks', 'Skin analysis, glow facials, cleanups & studio hygiene essentials.', IMG.e]
+    ['Eyebrow Microblading & Microshading', '3 Days Master Class', 'Hair-stroke microblading, powder ombre shading, brow mapping & pigment theory.', 'images/eyebrow-microblading.png'],
+    ['Lip Blush', '1 Week', 'Semi-permanent lip tinting, colour correction, lip mapping & aftercare techniques.', 'images/lip-blush.jpg'],
+    ['Self Grooming', '5 Days', 'Everyday skincare, natural day-to-evening makeup, hair styling & personal grooming.', IMG.a],
+    ['Advanced Bridal Artistry', '6 Weeks', 'South Indian bridal, HD & airbrush base, saree draping & client handling.', IMG.b]
   ];
 
   var gallery = [
