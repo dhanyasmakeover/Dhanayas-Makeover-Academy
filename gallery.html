@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Gallery | Dhanya's Makeover Academy</title>
+  <meta name="description"
+    content="Explore real brides, party makeovers, hair styling, and academy practice moments at Dhanya's Makeover Academy in Coimbatore.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Great+Vibes&family=Jost:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body data-page="gallery">
+  <header id="header">
+    <div class="wrap nav">
+      <a href="index.html" class="logo" aria-label="Dhanya's Makeover Academy Home">
+        <img src="images/logo.png" alt="Dhanya's Makeover Academy" class="logo-img">
+      </a>
+
+      <nav id="menu" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <div class="nav-dd">
+          <a href="index.html#courses" class="dd-toggle">Courses <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+          <div class="dd-menu">
+            <a href="index.html#courses">Eyebrow Microblading &amp; Microshading</a>
+            <a href="index.html#courses">Lip Blush</a>
+            <a href="index.html#courses">Self Grooming</a>
+            <a href="index.html#courses">Advanced Bridal Artistry</a>
+          </div>
+        </div>
+        <div class="nav-dd">
+          <a href="index.html#services" class="dd-toggle">Services <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+          <div class="dd-menu">
+            <a href="index.html#services">Bridal Makeup</a>
+            <a href="index.html#services">Party Makeup</a>
+            <a href="index.html#services">Hair Styling</a>
+            <a href="index.html#services">Facials &amp; Skin Care</a>
+            <a href="index.html#services">Nails &amp; Mehendi</a>
+            <a href="index.html#services">Saree Draping</a>
+          </div>
+        </div>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+      <a class="btn btn-gold wa-link nav-cta" data-msg="Hi, I would like to book an appointment." href="#" target="_blank"
+        rel="noopener"><i class="fa-brands fa-whatsapp"></i> Book Now</a>
+      <button id="burger" aria-label="Toggle menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="gal-hero">
+      <div class="wrap">
+        <p class="eyebrow">PORTFOLIO &amp; STUDIO MOMENTS</p>
+        <h1 class="lined-title"><span>Our Gallery</span></h1>
+        <p class="sub center">Real Brides, Beautiful Transformations &amp; Academy Moments.</p>
+        <div class="filters" id="galFilters" role="group" aria-label="Gallery category filters">
+          <button class="on" data-f="all" type="button">All</button>
+          <button data-f="bridal" type="button">Bridal Makeup</button>
+          <button data-f="party" type="button">Party Makeup</button>
+          <button data-f="hair" type="button">Hair Styling</button>
+          <button data-f="academy" type="button">Academy</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec gal-page-sec">
+      <div class="wrap">
+        <div class="gal-grid" id="galGrid"></div>
+        <div class="gal-cta">
+          <a href="index.html#contact" class="btn btn-gold">Book Your Makeover <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="index.html" class="btn btn-outline">Back to Home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div>
+        <a href="index.html" class="logo footer-logo" aria-label="Dhanya's Makeover Academy">
+          <img src="images/logo.png" alt="Dhanya's Makeover Academy" class="logo-img">
+        </a>
+        <p>Learn &bull; Transform &bull; Glow. Professional makeup &amp; beauty training with expert guidance in Coimbatore.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="index.html#courses">Courses</a>
+        <a href="index.html#services">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <div class="social"><a href="https://www.instagram.com/" target="_blank" rel="noopener"
+            aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://www.facebook.com/"
+            target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a
+            href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><i
+              class="fa-brands fa-youtube"></i></a><a class="wa-link" data-msg="Hi!" href="#" target="_blank"
+            rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div>
+      </div>
+    </div>
+    <p class="copy">&copy; <span id="yr"></span> Dhanya's Makeover Academy, Coimbatore. All rights reserved.</p>
+  </footer>
+
+  <a class="fab wa-fab wa-link" data-msg="Hi, I would like to know more about your courses and bookings." href="#" target="_blank" rel="noopener"
+    aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <button class="fab top-fab" id="toTop" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <div id="lightbox" class="lb" hidden role="dialog" aria-modal="true" aria-label="Image preview">
+    <button id="lbClose" class="lb-close" type="button" aria-label="Close">&times;</button>
+    <button id="lbPrev" class="lb-nav lb-prev" type="button" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+    <figure class="lb-stage">
+      <img alt="">
+      <figcaption id="lbCap" class="lb-cap"></figcaption>
+    </figure>
+    <button id="lbNext" class="lb-nav lb-next" type="button" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
